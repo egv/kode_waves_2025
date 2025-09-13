@@ -1,0 +1,118 @@
+{
+  "name": "on-device-ai-react-native",
+  "version": "1.0.0",
+  "description": "On-Device AI examples for React Native with TensorFlow.js and Cactus",
+  "main": "index.js",
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start",
+    "test": "jest",
+    "lint": "eslint .",
+    "pod-install": "cd ios && pod install",
+    "clean": "cd android && ./gradlew clean && cd ../ios && xcodebuild clean",
+    "build:android": "cd android && ./gradlew assembleRelease",
+    "build:ios": "cd ios && xcodebuild -workspace OnDeviceAI.xcworkspace -scheme OnDeviceAI -configuration Release"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-native": "0.73.1",
+    
+    "@tensorflow/tfjs": "^4.15.0",
+    "@tensorflow/tfjs-react-native": "^0.8.0",
+    "@tensorflow/tfjs-react-native-webgl": "^0.8.0",
+    
+    "cactus-react-native": "^0.1.0",
+    
+    "@react-native-ml-kit/text-recognition": "^1.4.0",
+    "@react-native-ml-kit/image-labeling": "^1.4.0",
+    "@react-native-ml-kit/barcode-scanning": "^1.4.0",
+    "@react-native-ml-kit/face-detection": "^1.4.0",
+    
+    "@react-navigation/native": "^6.1.9",
+    "@react-navigation/bottom-tabs": "^6.5.11",
+    "@react-navigation/stack": "^6.3.20",
+    
+    "react-native-screens": "^3.29.0",
+    "react-native-safe-area-context": "^4.8.2",
+    "react-native-gesture-handler": "^2.14.0",
+    "react-native-reanimated": "^3.6.1",
+    
+    "react-native-camera": "^4.2.1",
+    "react-native-image-picker": "^5.7.0",
+    "react-native-vision-camera": "^3.6.16",
+    
+    "react-native-fs": "^2.20.0",
+    "react-native-fetch-blob": "^0.10.8",
+    
+    "@react-native-async-storage/async-storage": "^1.21.0",
+    "react-native-mmkv": "^2.11.0",
+    
+    "react-native-vector-icons": "^10.0.3",
+    "react-native-linear-gradient": "^2.8.3",
+    "react-native-svg": "^14.1.0",
+    
+    "react-native-permissions": "^4.0.1",
+    "react-native-device-info": "^10.12.0",
+    
+    "axios": "^1.6.5",
+    "lodash": "^4.17.21",
+    "moment": "^2.30.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.7",
+    "@babel/preset-env": "^7.23.7",
+    "@babel/runtime": "^7.23.7",
+    "@react-native/babel-preset": "^0.73.18",
+    "@react-native/eslint-config": "^0.73.1",
+    "@react-native/metro-config": "^0.73.2",
+    "@react-native/typescript-config": "^0.73.1",
+    
+    "@types/react": "^18.2.45",
+    "@types/react-native": "^0.72.8",
+    "@types/lodash": "^4.14.202",
+    
+    "babel-jest": "^29.7.0",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "metro-react-native-babel-preset": "^0.77.0",
+    "prettier": "^3.1.1",
+    "react-native-dotenv": "^3.4.9",
+    "react-test-renderer": "18.2.0",
+    "typescript": "^5.3.3"
+  },
+  "jest": {
+    "preset": "react-native",
+    "moduleFileExtensions": [
+      "ts",
+      "tsx",
+      "js",
+      "jsx",
+      "json",
+      "node"
+    ]
+  },
+  "react-native": {
+    "tfjs": "@tensorflow/tfjs",
+    "cactus": "cactus-react-native"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/on-device-ai-mobile"
+  },
+  "keywords": [
+    "react-native",
+    "on-device-ai",
+    "tensorflow",
+    "cactus",
+    "ml-kit",
+    "machine-learning",
+    "mobile-ai"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/on-device-ai-mobile/issues"
+  },
+  "homepage": "https://github.com/yourusername/on-device-ai-mobile#readme"
+}

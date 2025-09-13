@@ -1,0 +1,119 @@
+name: on_device_ai_flutter
+description: On-Device AI examples for Flutter using Cactus framework
+version: 1.0.0+1
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+  flutter: '>=3.16.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Cactus Framework для on-device LLM
+  cactus: ^0.1.0
+  
+  # ML Kit для Flutter
+  google_mlkit_text_recognition: ^0.11.0
+  google_mlkit_image_labeling: ^0.10.0
+  google_mlkit_entity_extraction: ^0.10.0
+  google_mlkit_language_id: ^0.10.0
+  google_mlkit_smart_reply: ^0.10.0
+  google_mlkit_barcode_scanning: ^0.10.0
+  
+  # TensorFlow Lite для Flutter
+  tflite_flutter: ^0.10.4
+  tflite_flutter_helper: ^0.4.4
+  
+  # Firebase ML для управления моделями
+  firebase_core: ^2.24.2
+  firebase_ml_model_downloader: ^0.2.8
+  
+  # UI и навигация
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.1
+  go_router: ^12.1.3
+  
+  # Работа с изображениями
+  image_picker: ^1.0.5
+  camera: ^0.10.5+7
+  image: ^4.1.3
+  
+  # Утилиты
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  http: ^1.1.2
+  dio: ^5.4.0
+  
+  # Permissions
+  permission_handler: ^11.1.0
+  
+  # Состояние и реактивность
+  flutter_riverpod: ^2.4.9
+  rxdart: ^0.27.7
+  
+  # Хранение данных
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Производительность
+  flutter_cache_manager: ^3.3.1
+  cached_network_image: ^3.3.0
+  
+  # Анимации
+  lottie: ^2.7.0
+  flutter_animate: ^4.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.7
+  hive_generator: ^2.0.1
+  json_serializable: ^6.7.1
+  freezed: ^2.4.6
+  freezed_annotation: ^2.4.1
+  
+  # Testing
+  mockito: ^5.4.4
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/models/
+    - assets/images/
+    - assets/animations/
+  
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: fonts/Roboto-Regular.ttf
+        - asset: fonts/Roboto-Bold.ttf
+          weight: 700
+        - asset: fonts/Roboto-Light.ttf
+          weight: 300
+
+# Платформо-специфичные настройки
+flutter_native_splash:
+  color: "#4CAF50"
+  image: assets/images/splash.png
+  android: true
+  ios: true
+
+# Конфигурация для различных флейворов
+flavors:
+  development:
+    name: "OnDevice AI Dev"
+    applicationId: "com.ondeviceai.flutter.dev"
+    bundleId: "com.ondeviceai.flutter.dev"
+  
+  production:
+    name: "OnDevice AI"
+    applicationId: "com.ondeviceai.flutter"
+    bundleId: "com.ondeviceai.flutter"
